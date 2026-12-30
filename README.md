@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://vercel.app✦%20welcome%20to%20my%20space%20✦&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://vercel.app✦%20mirai%20nikki%20•%20welcome%20to%20my%20space%20✦&descAlignY=58&descSize=15" width="100%" />
 
   <br/>
 
