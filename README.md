@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Discord-profile-14141b?style=for-the-badge&logo=discord&logoColor=e8cfd7&color=24151e" alt="Discord" />
   </a>
   <a href="https://t.me/mir4xxq">
-    <img src="https://img.shields.io/badge/Telegram-@mir4xxq-14141b?style=for-the-badge&logo=telegram&logoColor=e8cfd7&color=24151e" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram?style=for-the-badge&logo=telegram&logoColor=e8cfd7&color=24151e" alt="Telegram" />
   </a>
 
   <br/><br/>
