@@ -1,1 +1,24 @@
-<img src="https://i.pinimg.com/736x/03/89/08/0389080112f0996a5bd096e7ab0ab9c2.jpg" width="100%" />
+<div align="center">
+
+  <img src="https://vercel.app✦%20welcome%20to%20my%20space%20✦&descAlignY=58&descSize=16" width="100%" />
+
+  <br/>
+
+  <a href="https://romance.rip" target="_blank">
+    <img src="https://shields.io" alt="romance.rip" />
+  </a>
+  <a href="https://steamcommunity.com" target="_blank">
+    <img src="https://shields.io" alt="Steam" />
+  </a>
+  <a href="https://discord.com" target="_blank">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <a href="https://t.me" target="_blank">
+    <img src="https://shields.io" alt="Telegram" />
+  </a>
+
+  <br/><br/>
+
+  <img src="https://vercel.app" width="100%" />
+
+</div>
