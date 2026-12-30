@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://c.tenor.com/NkqanKk4XmYAAAAd/tenor.gif" width="100%" height="210" alt="sakura banner" />
+  <img src="https://c.tenor.com/NkqanKk4XmYAAAAd/tenor.gif" width="75%" alt="sakura banner" />
 
   <br/><br/>
 
@@ -18,7 +18,5 @@
   </a>
 
   <br/><br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d47a96,55:24151e,100:0f0f14&height=95&section=footer" width="100%" alt="footer wave" />
 
 </div>
